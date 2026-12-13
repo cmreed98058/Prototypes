@@ -2,7 +2,7 @@
 
 Client website prototypes, published with GitHub Pages.
 
-Live site: https://cmreed98058.github.io/Renton/
+Live site: https://cmreed98058.github.io/Prototypes/
 
 ## How this repository is organized
 
