@@ -414,7 +414,7 @@ a { color: inherit; }
 .course-photos img { aspect-ratio: 3 / 2; object-fit: cover; width: 100%; }
 
 /* Race day timeline */
-.timeline { display: grid; grid-template-columns: repeat(6, minmax(10rem, 1fr)); gap: var(--size-16); position: relative; }
+.timeline { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--size-16); position: relative; }
 .timeline::before { content: ""; position: absolute; left: 0; right: 0; top: var(--size-12); height: 2px; background: var(--primary-light-3); }
 .timeline-step { position: relative; padding-top: var(--size-40); }
 .timeline-dot {
